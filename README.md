@@ -85,6 +85,7 @@ Python Leetcode problems
 | [0303-range-sum-query-immutable](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0704-binary-search](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0724-find-pivot-index) |
+| [0860-lemonade-change](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [1480-running-sum-of-1d-array](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1528-shuffle-string) |
 | [1672-richest-customer-wealth](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1672-richest-customer-wealth) |
@@ -165,6 +166,7 @@ Python Leetcode problems
 ## Greedy
 |  |
 | ------- |
+| [0860-lemonade-change](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/3691-maximum-total-subarray-value-ii) |
 ## Segment Tree
 |  |
