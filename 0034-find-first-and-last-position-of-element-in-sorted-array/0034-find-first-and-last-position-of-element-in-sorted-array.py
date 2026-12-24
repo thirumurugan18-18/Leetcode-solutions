@@ -1,18 +1,20 @@
-class Solution(object):
-    def searchRange(self, nums, target):
-        min=0
-        max=0
-        if target in nums:
-            for i in range(0,len(nums)):
-                if(nums[i]==target):
-                    min=i
-                    break
-            for j in range(len(nums)-1,-1,-1):
-                if(nums[j]==target):
-                    max=j
-                    break
-            return [min,max]
-        else:
-            return [-1,-1]
-
+class Solution:
+    def searchRange(self, nums: List[int], target: int) -> List[int]:
         
+        def search(x):
+            lo, hi = 0, len(nums)           
+            while lo < hi:
+                mid = (lo + hi) // 2
+                if nums[mid] < x:
+                    lo = mid+1
+                else:
+                    hi = mid                    
+            return lo
+        
+        lo = search(target)
+        hi = search(target+1)-1
+        
+        if lo <= hi:
+            return [lo, hi]
+                
+        return [-1, -1]
