@@ -93,6 +93,7 @@ Python Leetcode problems
 | [1528-shuffle-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1528-shuffle-string) |
 | [1672-richest-customer-wealth](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/3691-maximum-total-subarray-value-ii) |
@@ -133,6 +134,7 @@ Python Leetcode problems
 | [0041-first-missing-positive](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Sliding Window
 |  |
 | ------- |
@@ -156,6 +158,7 @@ Python Leetcode problems
 | [0037-sudoku-solver](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0867-transpose-matrix](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1672-richest-customer-wealth) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2319-check-if-matrix-is-x-matrix) |
 ## Prefix Sum
 |  |
