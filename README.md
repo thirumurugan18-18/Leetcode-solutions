@@ -92,6 +92,7 @@ Python Leetcode problems
 | [1480-running-sum-of-1d-array](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1528-shuffle-string) |
 | [1672-richest-customer-wealth](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1672-richest-customer-wealth) |
+| [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/3691-maximum-total-subarray-value-ii) |
@@ -147,6 +148,7 @@ Python Leetcode problems
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0704-binary-search) |
+| [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 ## Matrix
 |  |
 | ------- |
@@ -207,4 +209,8 @@ Python Leetcode problems
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0867-transpose-matrix) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 <!---LeetCode Topics End-->
