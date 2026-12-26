@@ -34,6 +34,7 @@ Python Leetcode problems
 | [0125-valid-palindrome](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0709-to-lower-case](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0709-to-lower-case) |
 | [0917-reverse-only-letters](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0917-reverse-only-letters) |
 | [1108-defanging-an-ip-address](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
@@ -138,6 +139,7 @@ Python Leetcode problems
 | [0041-first-missing-positive](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Sliding Window
 |  |
@@ -220,4 +222,12 @@ Python Leetcode problems
 |  |
 | ------- |
 | [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
