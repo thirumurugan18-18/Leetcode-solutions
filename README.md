@@ -35,6 +35,7 @@ Python Leetcode problems
 | [0242-valid-anagram](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0709-to-lower-case](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0709-to-lower-case) |
 | [0917-reverse-only-letters](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0917-reverse-only-letters) |
 | [1108-defanging-an-ip-address](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
@@ -129,6 +130,7 @@ Python Leetcode problems
 | ------- |
 | [0029-divide-two-integers](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0231-power-of-two](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0231-power-of-two) |
+| [0389-find-the-difference](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0389-find-the-difference) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 ## Hash Table
 |  |
@@ -140,6 +142,7 @@ Python Leetcode problems
 | [0217-contains-duplicate](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0389-find-the-difference) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Sliding Window
 |  |
@@ -177,6 +180,7 @@ Python Leetcode problems
 | ------- |
 | [0217-contains-duplicate](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/thirumurugan18-18/Leetcode-solutions/tree/master/0389-find-the-difference) |
 ## Design
 |  |
 | ------- |
